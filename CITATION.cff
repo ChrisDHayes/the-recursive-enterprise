@@ -6,6 +6,7 @@ authors:
     given-names: Christopher
 version: "1.0-rc2"
 repository-code: "https://github.com/ChrisDHayes/the-recursive-enterprise"
+url: "https://chrisdhayes.github.io/the-recursive-enterprise/"
 abstract: "Conceptual research and interactive narrative visualization examining recursive self-improvement, machine-native communication, organizational learning, and human authority through a fictional wealth-management case. This is a research preview candidate, not a fully validated final publication or empirical validation of the proposed frameworks."
 keywords:
   - recursive self-improvement

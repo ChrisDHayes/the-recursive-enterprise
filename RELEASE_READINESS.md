@@ -1,6 +1,6 @@
 # Publication readiness — S08 repository preparation
 
-**Status: V1.0 RC2 research preview candidate; author authorized public preview on December 16, 2026.** Verify visibility and hosting before sharing a live URL. Final validation remains open.  
+**Status: V1.0 RC2 research preview candidate; author authorized public preview on December 16, 2026.** Repository visibility is public and GitHub reported successful Pages deployment on December 17, 2026. Final validation and hosted browser testing remain open.  
 December 16, 2026 · Repository preparation and preview authorization, not a new research edition.
 
 The [original RC2 import](https://github.com/ChrisDHayes/the-recursive-enterprise/commit/5e3ee51481c8dc50fc0d2134adb7e97d6d6950d8) preserves all 41 baseline files. This stage improves the public-facing repository documentation and adds draft citation metadata. It does not modify the creative HTML engine, figures, or research manuscripts.
@@ -20,7 +20,7 @@ The [original RC2 import](https://github.com/ChrisDHayes/the-recursive-enterpris
 | Reader comprehension | Open | Recruit independent readers using the [protocol](research/reader-test-protocol.md); report misconceptions and unresolved friction, not just completion. |
 | Author / organizational permissions | Author decision | Confirm byline, voice, rights, confidentiality, references and any organizational permissions. Do not imply an employer endorsement. |
 | Licensing | Author decision | Decide reuse rights for prose, original figures and HTML/code; document scope explicitly. No license has been selected. |
-| Public deployment | Authorized for RC2 preview; verification pending | Author requested public release. Confirm actual repository visibility and hosted URL, then check navigation and downloads. |
+| Public deployment | GitHub reports success | [Production deployment run](https://github.com/ChrisDHayes/the-recursive-enterprise/actions/runs/50079331248) reported the [hosted preview](https://chrisdhayes.github.io/the-recursive-enterprise/). Live navigation, downloads and device smoke tests remain open. |
 | External launch | Not initiated | Author-approved final research and design articles, then coordinated Substack and LinkedIn distribution. |
 
 ## 2. Clean publication boundary
@@ -37,7 +37,7 @@ The [original RC2 import](https://github.com/ChrisDHayes/the-recursive-enterpris
 | --- | --- |
 | Attribution | Christopher Hayes; CDAIO perspective on wealth management. Confirm that credentials, affiliation wording (if any), and personal views statement reflect the author's intended byline. |
 | Reuse | Defer licensing until the author confirms rights. Consider separately defining reuse for essay/framework artwork versus website code, or retain a single rights-controlled publication. |
-| Visibility | Author authorized RC2 public preview. Pending verification; retain explicit limitations and distinguish preview from final release. |
+| Visibility | Author authorized RC2 public preview; public repository visibility verified. Retain explicit limitations and distinguish preview from final release. |
 
 The draft citation file is metadata, not a license or publication claim.
 

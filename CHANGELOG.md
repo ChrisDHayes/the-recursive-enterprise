@@ -1,5 +1,10 @@
 # Release history
 
+## V1.0 RC2 — hosted preview navigation — 2026-12-17
+
+- GitHub reported a successful Pages deployment and canonical preview URL; updated README experience links to the interactive hosted HTML instead of GitHub source-file views. Added hosted URL to draft citation metadata.
+- Hosted interaction tests remain outstanding; original HTML, research and illustrations are unchanged.
+
 ## V1.0 RC2 — public preview preparation — 2026-12-16
 
 - Author authorized moving RC2 into public research preview. Updated repository-facing status and citation metadata to distinguish a preview from a fully validated final release. Visibility and hosted URL require verification.

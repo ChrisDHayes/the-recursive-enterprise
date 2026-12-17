@@ -5,7 +5,9 @@
 Christopher Hayes · A CDAIO perspective on wealth management · December 2026  
 **V1.0 RC2 — public research preview candidate.** Not a peer-reviewed or fully validated final release. [Publication readiness and next decisions](RELEASE_READINESS.md)
 
-![A scene from The Recursive Enterprise showing an intelligence system inside a boundary of institutional authority.](images/desktop-24.png)
+**[Launch the live scrollytelling experience →](https://chrisdhayes.github.io/the-recursive-enterprise/)**
+
+[![A scene from The Recursive Enterprise showing an intelligence system inside a boundary of institutional authority.](images/desktop-24.png)](https://chrisdhayes.github.io/the-recursive-enterprise/)
 
 *One client. One correction. An evolving intelligence system. Can the institution remain in command?*
 
@@ -23,14 +25,14 @@ This independent conceptual research project connects recursive self-improvement
 
 | Experience | What it offers |
 | --- | --- |
-| **[The flagship scrollytelling experience](index.html)** | 28 visual beats, seven acts and a fictional client story. Follow the guided journey, then investigate the research. |
-| **[Living Intelligence companion](living-intelligence.html)** | A deeper reader-directed experience with interactive exhibits, educational laboratories and strategy scenarios. |
-| **[Framework atlas](framework-atlas.html)** | Eight original conceptual frameworks, with source notes and limitations. |
+| **[The flagship scrollytelling experience](https://chrisdhayes.github.io/the-recursive-enterprise/)** | 28 visual beats, seven acts and a fictional client story. Follow the guided journey, then investigate the research. |
+| **[Living Intelligence companion](https://chrisdhayes.github.io/the-recursive-enterprise/living-intelligence.html)** | A deeper reader-directed experience with interactive exhibits, educational laboratories and strategy scenarios. |
+| **[Framework atlas](https://chrisdhayes.github.io/the-recursive-enterprise/framework-atlas.html)** | Eight original conceptual frameworks, with source notes and limitations. |
 | **[Formal research manuscript](research/manuscript.md)** · [Word RC2](research/manuscript-RC2.docx) | The critical integrative research argument, seven propositions, methods and references. |
 | **[Research article](articles/the-recursive-enterprise.md)** | What recursive intelligence and machine coordination could mean for enterprise leaders. |
 | **[Design article](articles/designing-the-invisible.md)** | How narrative visualization and information design make abstract systems easier to understand. |
 
-The HTML links above point to the source files in this repository, not a live website. To explore before a live site is verified, download or clone the repository and open `index.html` in a modern JavaScript-enabled browser. The interactive pages are self-contained; external citations need internet access. A hosted URL will be added after deployment verification.
+The three experience links above open the published GitHub Pages site in a modern JavaScript-enabled browser. To explore offline, download or clone the repository and open the local [flagship HTML source](index.html), [Living Intelligence source](living-intelligence.html), or [framework atlas source](framework-atlas.html). The interactive pages are self-contained; external citations need internet access.
 
 ## From a technological question to an institutional one
 
@@ -45,7 +47,7 @@ These are analytical distinctions—not a universal AI maturity curve. Greater c
 
 ## Framework gallery
 
-Four entry points into the argument. Select any image to inspect it at full resolution, or visit the [complete atlas](framework-atlas.html).
+Four entry points into the argument. Select any image to inspect it at full resolution, or visit the [complete atlas](https://chrisdhayes.github.io/the-recursive-enterprise/framework-atlas.html).
 
 | A system that learns | A problem of assurance |
 | --- | --- |
@@ -69,10 +71,10 @@ The study distinguishes established theory and official guidance, bounded experi
 
 Hayes, C. (2026). *The recursive enterprise: Governing intelligence that acts, communicates and evolves beyond direct human supervision* [Interactive research experience; V1.0 RC2, research preview candidate].
 
-See [CITATION.cff](CITATION.cff) for machine-readable draft citation metadata. Cite the version consulted; replace the candidate designation and add the verified hosted URL only after the release is approved.
+See [CITATION.cff](CITATION.cff) for machine-readable draft citation metadata. Cite the version consulted; retain the candidate designation until the final release is approved. Hosted preview: https://chrisdhayes.github.io/the-recursive-enterprise/
 
 Christopher Hayes, CDAIO. Attribution is proposed for the independent research publication, not an employer endorsement. Licensing and permission to distribute or reuse the materials are not yet granted by this repository. The research is educational and conceptual, not client-specific advice.
 
 ## Release and deployment
 
-The imported RC2 baseline remains preserved in [Git history](https://github.com/ChrisDHayes/the-recursive-enterprise/commit/5e3ee51481c8dc50fc0d2134adb7e97d6d6950d8). The author has authorized moving RC2 into public preview. Repository visibility and GitHub Pages status must be verified separately; the candidate is not a final validated release. No reuse license has been selected. See the [release checklist](RELEASE_READINESS.md) for a safe sequence from candidate to publication and the [changelog](CHANGELOG.md) for version history.
+The imported RC2 baseline remains preserved in [Git history](https://github.com/ChrisDHayes/the-recursive-enterprise/commit/5e3ee51481c8dc50fc0d2134adb7e97d6d6950d8). The repository is public and GitHub reported a successful Pages deployment on December 17, 2026. Hosted browser and accessibility checks remain open. The candidate is not a final validated release; no reuse license has been selected. See the [release checklist](RELEASE_READINESS.md) for a safe sequence from candidate to publication and the [changelog](CHANGELOG.md) for version history.
