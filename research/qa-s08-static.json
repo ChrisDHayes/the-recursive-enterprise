@@ -1,0 +1,171 @@
+{
+  "scope": "Static files only; no external links, empirical claims, or live-browser behavior validated.",
+  "html": {
+    "index.html": {
+      "unique_id_count": 142,
+      "duplicate_ids": [],
+      "main_landmark_count": 1,
+      "missing_img_alt_count": 0,
+      "missing_local_targets": [],
+      "unresolved_static_fragments": [],
+      "inline_js_syntax": [
+        {
+          "script": 1,
+          "syntax_ok": true
+        },
+        {
+          "script": 2,
+          "syntax_ok": true
+        },
+        {
+          "script": 3,
+          "syntax_ok": true
+        }
+      ]
+    },
+    "living-intelligence.html": {
+      "unique_id_count": 89,
+      "duplicate_ids": [],
+      "main_landmark_count": 1,
+      "missing_img_alt_count": 0,
+      "missing_local_targets": [],
+      "unresolved_static_fragments": [],
+      "inline_js_syntax": [
+        {
+          "script": 1,
+          "syntax_ok": true
+        }
+      ]
+    },
+    "framework-atlas.html": {
+      "unique_id_count": 9,
+      "duplicate_ids": [],
+      "main_landmark_count": 1,
+      "missing_img_alt_count": 0,
+      "missing_local_targets": [],
+      "unresolved_static_fragments": [],
+      "inline_js_syntax": []
+    }
+  },
+  "markdown": {
+    "CHANGELOG.md": {
+      "local_missing_targets": []
+    },
+    "README.md": {
+      "local_missing_targets": []
+    },
+    "RELEASE_READINESS.md": {
+      "local_missing_targets": []
+    },
+    "articles/designing-the-invisible.md": {
+      "local_missing_targets": []
+    },
+    "articles/the-recursive-enterprise.md": {
+      "local_missing_targets": []
+    },
+    "research/assurance-s06.md": {
+      "local_missing_targets": []
+    },
+    "research/assurance-s07.md": {
+      "local_missing_targets": []
+    },
+    "research/assurance.md": {
+      "local_missing_targets": []
+    },
+    "research/manuscript.md": {
+      "local_missing_targets": []
+    },
+    "research/reader-test-protocol.md": {
+      "local_missing_targets": []
+    },
+    "research/references.md": {
+      "local_missing_targets": []
+    },
+    "research/screenplay-storyboard.md": {
+      "local_missing_targets": []
+    }
+  },
+  "framework_assets": {
+    "F01": {
+      "title": "Dimensions of machine independence",
+      "png_dimensions": [
+        2400,
+        1500
+      ],
+      "svg_title_desc_present": true
+    },
+    "F02": {
+      "title": "The Recursive Enterprise System",
+      "png_dimensions": [
+        2400,
+        1500
+      ],
+      "svg_title_desc_present": true
+    },
+    "F03": {
+      "title": "Evolution of the advisor-support system",
+      "png_dimensions": [
+        2400,
+        1500
+      ],
+      "svg_title_desc_present": true
+    },
+    "F04": {
+      "title": "Institutional Absorption Frontier",
+      "png_dimensions": [
+        2400,
+        1500
+      ],
+      "svg_title_desc_present": true
+    },
+    "F05": {
+      "title": "Observability and Assurance Gap",
+      "png_dimensions": [
+        2400,
+        1500
+      ],
+      "svg_title_desc_present": true
+    },
+    "F06": {
+      "title": "Optimization Collision",
+      "png_dimensions": [
+        2400,
+        1500
+      ],
+      "svg_title_desc_present": true
+    },
+    "F07": {
+      "title": "Governed Evolution Architecture",
+      "png_dimensions": [
+        2400,
+        1500
+      ],
+      "svg_title_desc_present": true
+    },
+    "F08": {
+      "title": "The Dual-Learning Enterprise",
+      "png_dimensions": [
+        2400,
+        1500
+      ],
+      "svg_title_desc_present": true
+    }
+  },
+  "documents": {
+    "manuscript-RC1.docx": {
+      "zip_crc_ok": true,
+      "main_xml_parsed": true
+    },
+    "manuscript-RC2.docx": {
+      "zip_crc_ok": true,
+      "main_xml_parsed": true
+    }
+  },
+  "checks": {
+    "reference_register_numbered_items": 23,
+    "candidate_citation_metadata_present": true,
+    "employer_name_text_scan_matches": []
+  },
+  "blocking_issues": [],
+  "runtime_anchor_review": []
+}

@@ -1,5 +1,12 @@
 # Release history
 
+## V1.0 RC2 — S08 repository preparation — 2026-12-16
+
+- Imported and verified the original 41-file RC2 publication package in the private repository; the baseline remains available at commit `5e3ee51481c8dc50fc0d2134adb7e97d6d6950d8`.
+- Reworked the README as a visual publication gateway using original scrollytelling and framework assets; added draft citation metadata and a decision-linked publication-readiness register.
+- Added a repeatable static validation script and report. The new browser attempt was blocked by missing Chromium executable; prior S07 browser checks are retained and live-hosted/cross-device checks remain open.
+- Regenerated checksums for the current repository candidate. The HTML experiences, original figures, manuscripts and articles remain unchanged; no public deployment, license selection or final author approval implied.
+
 ## Scrollytelling V1.0 RC — 2026-12-14
 - S06 publication package: flagship scrollytelling edition, RC4 research companion, preserved formal manuscript RC1, original framework assets, two author-review articles, reader test protocol, screenplay and updated assurance register.
 - Aligned the research article's fictional opening with the advisor-discovered liquidity omission in the flagship.
