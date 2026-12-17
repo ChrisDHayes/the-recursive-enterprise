@@ -1,7 +1,7 @@
 # Publication readiness — S08 repository preparation
 
-**Status: private, author-review candidate (V1.0 RC2). No public release authorized.**  
-December 16, 2026 · Repository preparation, not a new research edition.
+**Status: V1.0 RC2 research preview candidate; author authorized public preview on December 16, 2026.** Verify visibility and hosting before sharing a live URL. Final validation remains open.  
+December 16, 2026 · Repository preparation and preview authorization, not a new research edition.
 
 The [original RC2 import](https://github.com/ChrisDHayes/the-recursive-enterprise/commit/5e3ee51481c8dc50fc0d2134adb7e97d6d6950d8) preserves all 41 baseline files. This stage improves the public-facing repository documentation and adds draft citation metadata. It does not modify the creative HTML engine, figures, or research manuscripts.
 
@@ -20,7 +20,7 @@ The [original RC2 import](https://github.com/ChrisDHayes/the-recursive-enterpris
 | Reader comprehension | Open | Recruit independent readers using the [protocol](research/reader-test-protocol.md); report misconceptions and unresolved friction, not just completion. |
 | Author / organizational permissions | Author decision | Confirm byline, voice, rights, confidentiality, references and any organizational permissions. Do not imply an employer endorsement. |
 | Licensing | Author decision | Decide reuse rights for prose, original figures and HTML/code; document scope explicitly. No license has been selected. |
-| Public deployment | Not authorized | Repository remains private; author explicitly approves visibility and public hosting. Confirm actual hosted URL and check navigation and downloads. |
+| Public deployment | Authorized for RC2 preview; verification pending | Author requested public release. Confirm actual repository visibility and hosted URL, then check navigation and downloads. |
 | External launch | Not initiated | Author-approved final research and design articles, then coordinated Substack and LinkedIn distribution. |
 
 ## 2. Clean publication boundary
@@ -37,14 +37,14 @@ The [original RC2 import](https://github.com/ChrisDHayes/the-recursive-enterpris
 | --- | --- |
 | Attribution | Christopher Hayes; CDAIO perspective on wealth management. Confirm that credentials, affiliation wording (if any), and personal views statement reflect the author's intended byline. |
 | Reuse | Defer licensing until the author confirms rights. Consider separately defining reuse for essay/framework artwork versus website code, or retain a single rights-controlled publication. |
-| Visibility | Keep private through final evidence and author review; explicitly authorize public repository and Pages hosting only when ready. |
+| Visibility | Author authorized RC2 public preview. Pending verification; retain explicit limitations and distinguish preview from final release. |
 
 The draft citation file is metadata, not a license or publication claim.
 
-## 4. Deployment checklist — after approval
+## 4. Deployment checklist — public preview, then final release
 
-1. Resolve or explicitly document remaining release gates and create an approved release revision without overwriting the RC2 history.
-2. Confirm rights and add the chosen license(s) if applicable. Set visibility deliberately.
+1. Document remaining gates prominently in the public preview. Complete them before designating a fully validated final release; preserve RC2 history.
+2. Confirm rights and choose reuse license(s) if applicable; none has been selected. Set visibility deliberately.
 3. In GitHub repository Settings → Pages, select the approved branch and repository root for static hosting, if supported by the account and repository settings. Retain `.nojekyll`. No build process is necessary.
 4. Record the actual deployed URL only after the deployment succeeds. Verify all HTML experiences, links and downloads: seven acts, 28 beats (forward and backward), still mode, inspector, all eight exhibits, six lab tabs and controls, four strategy scenarios, reflection prompts, companion and atlas. Check keyboard-only use, actual mobile, Safari/Firefox/Chromium, reduced motion and external citation links.
 5. Update the README and candidate citation metadata with the final version and real release date/URL. Preserve the reviewed source register and accurately report test scope.

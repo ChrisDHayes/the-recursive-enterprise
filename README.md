@@ -3,7 +3,7 @@
 **When AI learns to improve itself, what must the enterprise learn to govern?**
 
 Christopher Hayes · A CDAIO perspective on wealth management · December 2026  
-**V1.0 RC2 — author-review release candidate.** [Publication readiness and next decisions](RELEASE_READINESS.md)
+**V1.0 RC2 — public research preview candidate.** Not a peer-reviewed or fully validated final release. [Publication readiness and next decisions](RELEASE_READINESS.md)
 
 ![A scene from The Recursive Enterprise showing an intelligence system inside a boundary of institutional authority.](images/desktop-24.png)
 
@@ -30,7 +30,7 @@ This independent conceptual research project connects recursive self-improvement
 | **[Research article](articles/the-recursive-enterprise.md)** | What recursive intelligence and machine coordination could mean for enterprise leaders. |
 | **[Design article](articles/designing-the-invisible.md)** | How narrative visualization and information design make abstract systems easier to understand. |
 
-The HTML links above point to the source files in this repository, not a live website. While the repository is private, download or clone it and open `index.html` in a modern JavaScript-enabled browser. The interactive pages are self-contained; external citations need internet access. A hosted URL will be added after approval and deployment verification.
+The HTML links above point to the source files in this repository, not a live website. To explore before a live site is verified, download or clone the repository and open `index.html` in a modern JavaScript-enabled browser. The interactive pages are self-contained; external citations need internet access. A hosted URL will be added after deployment verification.
 
 ## From a technological question to an institutional one
 
@@ -67,7 +67,7 @@ The study distinguishes established theory and official guidance, bounded experi
 
 ## Cite and attribute
 
-Hayes, C. (2026). *The recursive enterprise: Governing intelligence that acts, communicates and evolves beyond direct human supervision* [Interactive research experience; V1.0 RC2, author-review candidate].
+Hayes, C. (2026). *The recursive enterprise: Governing intelligence that acts, communicates and evolves beyond direct human supervision* [Interactive research experience; V1.0 RC2, research preview candidate].
 
 See [CITATION.cff](CITATION.cff) for machine-readable draft citation metadata. Cite the version consulted; replace the candidate designation and add the verified hosted URL only after the release is approved.
 
@@ -75,4 +75,4 @@ Christopher Hayes, CDAIO. Attribution is proposed for the independent research p
 
 ## Release and deployment
 
-The imported RC2 baseline remains preserved in [Git history](https://github.com/ChrisDHayes/the-recursive-enterprise/commit/5e3ee51481c8dc50fc0d2134adb7e97d6d6950d8). This repository remains a private author-review workspace. No public launch, license selection, or GitHub Pages deployment is implied. See the [release checklist](RELEASE_READINESS.md) for a safe sequence from candidate to publication and the [changelog](CHANGELOG.md) for version history.
+The imported RC2 baseline remains preserved in [Git history](https://github.com/ChrisDHayes/the-recursive-enterprise/commit/5e3ee51481c8dc50fc0d2134adb7e97d6d6950d8). The author has authorized moving RC2 into public preview. Repository visibility and GitHub Pages status must be verified separately; the candidate is not a final validated release. No reuse license has been selected. See the [release checklist](RELEASE_READINESS.md) for a safe sequence from candidate to publication and the [changelog](CHANGELOG.md) for version history.

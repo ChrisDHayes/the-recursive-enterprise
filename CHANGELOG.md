@@ -1,5 +1,10 @@
 # Release history
 
+## V1.0 RC2 — public preview preparation — 2026-12-16
+
+- Author authorized moving RC2 into public research preview. Updated repository-facing status and citation metadata to distinguish a preview from a fully validated final release. Visibility and hosted URL require verification.
+- No changes to research, figures, interactive experiences or unresolved assurance findings; no license selected.
+
 ## V1.0 RC2 — S08 repository preparation — 2026-12-16
 
 - Imported and verified the original 41-file RC2 publication package in the private repository; the baseline remains available at commit `5e3ee51481c8dc50fc0d2134adb7e97d6d6950d8`.
