@@ -1,0 +1,18 @@
+[
+  {
+    "viewport": "desktop",
+    "beat_failures": [],
+    "reflection": "5 of 5 correct \u00b7 5 answered. Revisit any scene to explore the distinction.",
+    "overflow_px": 0,
+    "page_errors": [],
+    "tested": "56 direct forward/reverse beat jumps, stage inspector/zoom/Escape, still toggle, 8 gallery and 6 lab tabs, research filters, 4 strategy selections and reset, reflection submit/reset"
+  },
+  {
+    "viewport": "mobile",
+    "beat_failures": [],
+    "reflection": "5 of 5 correct \u00b7 5 answered. Revisit any scene to explore the distinction.",
+    "overflow_px": 0,
+    "page_errors": [],
+    "tested": "56 direct forward/reverse beat jumps, stage inspector/zoom/Escape, still toggle, 8 gallery and 6 lab tabs, research filters, 4 strategy selections and reset, reflection submit/reset"
+  }
+]

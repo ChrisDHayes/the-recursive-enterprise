@@ -1,0 +1,62 @@
+[
+  {
+    "viewport": "desktop",
+    "pages": {
+      "index.html": {
+        "mode": "set_content",
+        "http_status": null,
+        "skip_first_tab": true,
+        "skip_focus_target": "main-content",
+        "horizontal_overflow": 0,
+        "sampled_beat_mismatches": [],
+        "still_mode_pressed": "true",
+        "keyboard_focus_indicators": true
+      },
+      "living-intelligence.html": {
+        "mode": "set_content",
+        "http_status": null,
+        "skip_first_tab": true,
+        "skip_focus_target": "main-content",
+        "horizontal_overflow": 0
+      },
+      "framework-atlas.html": {
+        "mode": "set_content",
+        "http_status": null,
+        "skip_first_tab": true,
+        "skip_focus_target": "main-content",
+        "horizontal_overflow": 0
+      }
+    },
+    "errors": []
+  },
+  {
+    "viewport": "mobile viewport",
+    "pages": {
+      "index.html": {
+        "mode": "set_content",
+        "http_status": null,
+        "skip_first_tab": true,
+        "skip_focus_target": "main-content",
+        "horizontal_overflow": 0,
+        "sampled_beat_mismatches": [],
+        "still_mode_pressed": "true",
+        "keyboard_focus_indicators": true
+      },
+      "living-intelligence.html": {
+        "mode": "set_content",
+        "http_status": null,
+        "skip_first_tab": true,
+        "skip_focus_target": "main-content",
+        "horizontal_overflow": 0
+      },
+      "framework-atlas.html": {
+        "mode": "set_content",
+        "http_status": null,
+        "skip_first_tab": true,
+        "skip_focus_target": "main-content",
+        "horizontal_overflow": 0
+      }
+    },
+    "errors": []
+  }
+]
