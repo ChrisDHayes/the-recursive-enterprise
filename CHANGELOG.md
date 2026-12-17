@@ -1,5 +1,10 @@
 # Release history
 
+## V1.0 RC2 — hosted preview access check — 2026-12-17
+
+- Verified all three hosted HTML experiences, sampled flagship act navigation, all eight atlas images, and three rendered Markdown research documents in desktop Chrome.
+- Replaced the Word source-file preview link with the direct DOCX download URL. Actual download/open, full navigation, accessibility and broader device testing remain open. Research content unchanged.
+
 ## V1.0 RC2 — hosted preview navigation — 2026-12-17
 
 - GitHub reported a successful Pages deployment and canonical preview URL; updated README experience links to the interactive hosted HTML instead of GitHub source-file views. Added hosted URL to draft citation metadata.

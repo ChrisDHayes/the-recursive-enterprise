@@ -1,6 +1,6 @@
 # Publication readiness — S08 repository preparation
 
-**Status: V1.0 RC2 research preview candidate; author authorized public preview on December 16, 2026.** Repository visibility is public and GitHub reported successful Pages deployment on December 17, 2026. Final validation and hosted browser testing remain open.  
+**Status: V1.0 RC2 research preview candidate; author authorized public preview on December 16, 2026.** Repository visibility is public and GitHub reported successful Pages deployment on December 17, 2026. Sampled hosted desktop browser checks passed on December 17; final validation and broader device and interaction testing remain open.  
 December 16, 2026 · Repository preparation and preview authorization, not a new research edition.
 
 The [original RC2 import](https://github.com/ChrisDHayes/the-recursive-enterprise/commit/5e3ee51481c8dc50fc0d2134adb7e97d6d6950d8) preserves all 41 baseline files. This stage improves the public-facing repository documentation and adds draft citation metadata. It does not modify the creative HTML engine, figures, or research manuscripts.
@@ -16,11 +16,11 @@ The [original RC2 import](https://github.com/ChrisDHayes/the-recursive-enterpris
 | Targeted evidence audit | Inherited from S07 | [Assurance register](research/assurance-s07.md): selected sources and full-text sections, not replicated experiments. |
 | Complete source and APA reconciliation | Open | Independently verify each material numerical claim and caption, source versions, author/date/title/DOI and APA 7 formatting across formats. |
 | Accessibility | Partial | Inherited S07 sampled Chromium skip-link, focus and reduced-motion tests. Full keyboard path, contrast, zoom/reflow, screen reader and actual assistive technology review still required. |
-| Browser and devices | Partial | Earlier Chromium viewport tests passed sampled checks. A new local attempt could not launch because no executable Chromium browser was installed. Firefox, Safari, physical mobile, and hosted smoke test remain open. |
+| Browser and devices | Partial | Earlier Chromium viewport tests passed sampled checks. A new local attempt could not launch because no executable Chromium browser was installed. Hosted desktop Chrome smoke test passed for all three experiences; sampled flagship act navigation worked, and all eight atlas images loaded. Firefox, Safari, physical mobile, and exhaustive navigation checks remain open. |
 | Reader comprehension | Open | Recruit independent readers using the [protocol](research/reader-test-protocol.md); report misconceptions and unresolved friction, not just completion. |
 | Author / organizational permissions | Author decision | Confirm byline, voice, rights, confidentiality, references and any organizational permissions. Do not imply an employer endorsement. |
 | Licensing | Author decision | Decide reuse rights for prose, original figures and HTML/code; document scope explicitly. No license has been selected. |
-| Public deployment | GitHub reports success | [Production deployment run](https://github.com/ChrisDHayes/the-recursive-enterprise/actions/runs/50079331248) reported the [hosted preview](https://chrisdhayes.github.io/the-recursive-enterprise/). Live navigation, downloads and device smoke tests remain open. |
+| Public deployment | GitHub reports success | [Production deployment run](https://github.com/ChrisDHayes/the-recursive-enterprise/actions/runs/50079331248) reported the [hosted preview](https://chrisdhayes.github.io/the-recursive-enterprise/). The [subsequent navigation deployment](https://github.com/ChrisDHayes/the-recursive-enterprise/actions/runs/50082306088) also succeeded. The hosted HTML pages and GitHub-rendered Markdown manuscript and both articles opened in desktop Chrome. The Word link was changed to GitHub’s verified raw document URL; actual DOCX download/open and broader device testing remain open. |
 | External launch | Not initiated | Author-approved final research and design articles, then coordinated Substack and LinkedIn distribution. |
 
 ## 2. Clean publication boundary

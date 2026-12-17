@@ -28,11 +28,11 @@ This independent conceptual research project connects recursive self-improvement
 | **[The flagship scrollytelling experience](https://chrisdhayes.github.io/the-recursive-enterprise/)** | 28 visual beats, seven acts and a fictional client story. Follow the guided journey, then investigate the research. |
 | **[Living Intelligence companion](https://chrisdhayes.github.io/the-recursive-enterprise/living-intelligence.html)** | A deeper reader-directed experience with interactive exhibits, educational laboratories and strategy scenarios. |
 | **[Framework atlas](https://chrisdhayes.github.io/the-recursive-enterprise/framework-atlas.html)** | Eight original conceptual frameworks, with source notes and limitations. |
-| **[Formal research manuscript](research/manuscript.md)** · [Word RC2](research/manuscript-RC2.docx) | The critical integrative research argument, seven propositions, methods and references. |
+| **[Formal research manuscript](research/manuscript.md)** · [Download Word manuscript (DOCX)](https://github.com/ChrisDHayes/the-recursive-enterprise/raw/refs/heads/main/research/manuscript-RC2.docx) | The critical integrative research argument, seven propositions, methods and references. |
 | **[Research article](articles/the-recursive-enterprise.md)** | What recursive intelligence and machine coordination could mean for enterprise leaders. |
 | **[Design article](articles/designing-the-invisible.md)** | How narrative visualization and information design make abstract systems easier to understand. |
 
-The three experience links above open the published GitHub Pages site in a modern JavaScript-enabled browser. To explore offline, download or clone the repository and open the local [flagship HTML source](index.html), [Living Intelligence source](living-intelligence.html), or [framework atlas source](framework-atlas.html). The interactive pages are self-contained; external citations need internet access.
+The three experience links above open the published GitHub Pages site in a modern JavaScript-enabled browser. The research and design articles and Markdown manuscript open for reading on GitHub; the Word link points directly to the downloadable DOCX. To explore offline, download or clone the repository and open the local [flagship HTML source](index.html), [Living Intelligence source](living-intelligence.html), or [framework atlas source](framework-atlas.html). The interactive pages are self-contained; external citations need internet access.
 
 ## From a technological question to an institutional one
 
